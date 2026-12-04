@@ -174,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0509-fibonacci-number) |
 | [0647-palindromic-substrings](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0647-palindromic-substrings) |
+| [1143-longest-common-subsequence](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1143-longest-common-subsequence) |
 | [1735-count-ways-to-make-array-with-product](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1735-count-ways-to-make-array-with-product) |
 ## Greedy
 |  |
@@ -323,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
+| [1143-longest-common-subsequence](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1143-longest-common-subsequence) |
 | [1542-find-longest-awesome-substring](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1542-find-longest-awesome-substring) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Enumeration
@@ -483,4 +485,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0812-largest-triangle-area](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0812-largest-triangle-area) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
