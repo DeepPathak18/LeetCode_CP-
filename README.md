@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0057-insert-interval) |
 | [0079-word-search](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0090-subsets-ii) |
+| [0134-gas-station](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0137-single-number-ii) |
 | [0149-max-points-on-a-line](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0149-max-points-on-a-line) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0134-gas-station](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0134-gas-station) |
 | [0435-non-overlapping-intervals](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0435-non-overlapping-intervals) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0881-boats-to-save-people](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0881-boats-to-save-people) |
