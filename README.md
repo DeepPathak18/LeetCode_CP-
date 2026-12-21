@@ -265,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0137-single-number-ii) |
+| [0191-number-of-1-bits](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0260-single-number-iii) |
 | [0342-power-of-four](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0342-power-of-four) |
@@ -494,4 +495,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1143-longest-common-subsequence) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
