@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3842-toggle-light-bulbs](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3903-smallest-stable-index-i](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -382,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3903-smallest-stable-index-i](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Geometry
 |  |
 | ------- |
