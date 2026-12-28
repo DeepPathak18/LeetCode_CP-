@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1323-maximum-69-number](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1323-maximum-69-number) |
 | [1486-xor-operation-in-an-array](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1486-xor-operation-in-an-array) |
 | [1518-water-bottles](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1518-water-bottles) |
+| [1523-count-odd-numbers-in-an-interval-range](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1735-count-ways-to-make-array-with-product](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1735-count-ways-to-make-array-with-product) |
 | [1922-count-good-numbers](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1922-count-good-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1979-find-greatest-common-divisor-of-array) |
