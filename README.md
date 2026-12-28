@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1201-ugly-number-iii](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1201-ugly-number-iii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1323-maximum-69-number](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1323-maximum-69-number) |
+| [1486-xor-operation-in-an-array](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1486-xor-operation-in-an-array) |
 | [1518-water-bottles](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1518-water-bottles) |
 | [1735-count-ways-to-make-array-with-product](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1735-count-ways-to-make-array-with-product) |
 | [1922-count-good-numbers](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1922-count-good-numbers) |
@@ -288,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0405-convert-a-number-to-hexadecimal](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0832-flipping-an-image](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0832-flipping-an-image) |
 | [1386-cinema-seat-allocation](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1386-cinema-seat-allocation) |
+| [1486-xor-operation-in-an-array](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1486-xor-operation-in-an-array) |
 | [1542-find-longest-awesome-substring](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1542-find-longest-awesome-substring) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/3513-number-of-unique-xor-triplets-i) |
 ## Heap (Priority Queue)
