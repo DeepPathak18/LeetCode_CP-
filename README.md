@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1652-defuse-the-bomb](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1652-defuse-the-bomb) |
 | [1735-count-ways-to-make-array-with-product](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1735-count-ways-to-make-array-with-product) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1122-relative-sort-array](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1122-relative-sort-array) |
 | [1386-cinema-seat-allocation](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1386-cinema-seat-allocation) |
 | [1542-find-longest-awesome-substring](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1542-find-longest-awesome-substring) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3483-unique-3-digit-even-numbers](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/3483-unique-3-digit-even-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0387-first-unique-character-in-a-string) |
 | [1051-height-checker](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1122-relative-sort-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
@@ -352,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1143-longest-common-subsequence](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1143-longest-common-subsequence) |
 | [1542-find-longest-awesome-substring](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1542-find-longest-awesome-substring) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/3894-traffic-signal-color) |
 ## Enumeration
