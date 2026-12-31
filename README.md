@@ -481,6 +481,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0207-course-schedule) |
+| [1791-find-center-of-star-graph](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1791-find-center-of-star-graph) |
 ## Topological Sort
 |  |
 | ------- |
