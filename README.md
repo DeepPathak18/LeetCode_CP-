@@ -251,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0441-arranging-coins) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -537,4 +538,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0976-largest-perimeter-triangle) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
