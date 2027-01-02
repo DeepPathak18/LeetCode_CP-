@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1207-unique-number-of-occurrences](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1207-unique-number-of-occurrences) |
 | [1386-cinema-seat-allocation](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1386-cinema-seat-allocation) |
 | [1542-find-longest-awesome-substring](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1542-find-longest-awesome-substring) |
+| [1796-second-largest-digit-in-a-string](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3483-unique-3-digit-even-numbers](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/3483-unique-3-digit-even-numbers) |
@@ -361,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1143-longest-common-subsequence](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1143-longest-common-subsequence) |
 | [1542-find-longest-awesome-substring](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1542-find-longest-awesome-substring) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/DeepPathak18/LeetCode_CP-/tree/master/3894-traffic-signal-color) |
